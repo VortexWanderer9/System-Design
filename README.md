@@ -242,4 +242,5 @@ System design is a mix of art and science. It’s about **making decisions** tha
 7. **Fault Tolerance & High Availability** to ensure uptime
 8. **Security** measures for protection
 9. **Testing & Monitoring** for maintenance
+10. $$ just a tech
 
